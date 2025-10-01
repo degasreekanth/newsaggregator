@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.css"
+      integrity="sha512-HHsOC+h3najWR7OKiGZtfhFIEzg5VRIPde0kB0bG2QRidTQqf+sbfcxCTB16AcFB93xMjnBIKE29/MjdzXE+qw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+    <title>News Website</title>
+  </head>
+  <body>
+    <!-- Main Heading -->
+    <div class="main-heading">
+      <button id="refreshBtn" class="refresh-btn" title="Refresh News">
+        <i class="fa-solid fa-refresh"></i>
+      </button>
+      <h1>DeskyNews</h1>
+      <div class="offline-indicator" id="offlineIndicator">
+        <i class="fa-solid fa-wifi-slash"></i> Offline
+      </div>
+    </div>
+
+    <!-- Category Filter -->
+    <div class="category-filter">
+      <h3>Filter by Category:</h3>
+      <div class="filter-buttons">
+        <button class="filter-btn active" data-category="general">
+          General
+        </button>
+        <button class="filter-btn" data-category="sports">Sports</button>
+        <button class="filter-btn" data-category="business">Business</button>
+        <button class="filter-btn" data-category="technology">
+          Technology
+        </button>
+      </div>
+    </div>
+    <!-- Loading Spinner -->
+    <div class="loading-spinner" id="loadingSpinner">
+      <div class="spinner"></div>
+      <p>Loading news from multiple sources...</p>
+    </div>
+
+    <!-- Error Messages -->
+    <div class="error-container" id="errorContainer"></div>
+
+    <div class="topHeadlines">
+      <div class="left">
+        <div class="title">
+          <h2>Breaking News</h2>
+          <div class="source-indicators">
+            <span class="source-status" data-source="newsapi">NewsAPI</span>
+            <span class="source-status" data-source="guardian">Guardian</span>
+            <span class="source-status" data-source="nytimes">NY Times</span>
+          </div>
+        </div>
+        <div class="img" id="breakingImg"></div>
+        <div class="text" id="breakingNews">
+          <div class="title"></div>
+          <div class="description"></div>
+          <div class="source-info"></div>
+        </div>
+      </div>
+      <div class="right">
+        <div class="title">
+          <h2>Top Headlines</h2>
+          <div class="news-stats" id="newsStats">
+            <span id="totalArticles">0 articles</span> •
+            <span id="activeSources">0 sources</span>
+          </div>
+        </div>
+        <div class="topNews"></div>
+      </div>
+    </div>
+    <div class="page2">
+      <div class="news" id="allNews">
+        <div class="title">
+          <h2>All News Sources</h2>
+          <div class="source-breakdown" id="sourceBreakdown"></div>
+        </div>
+        <div class="newsBox" id="aggregatedNews"></div>
+      </div>
+
+      <div class="news" id="sportsNews" style="display: none">
+        <div class="title">
+          <h2>Sports News</h2>
+        </div>
+        <div class="newsBox"></div>
+      </div>
+      <div class="news" id="businessNews" style="display: none">
+        <div class="title">
+          <h2>Business News</h2>
+        </div>
+        <div class="newsBox"></div>
+      </div>
+      <div class="news" id="techNews" style="display: none">
+        <div class="title">
+          <h2>Technology News</h2>
+        </div>
+        <div class="newsBox"></div>
+      </div>
+    </div>
+
+    <div class="footer">
+      <div class="box">
+        <div class="left">
+          <div class="categories">
+            <p>Categories</p>
+            <div>
+              <p>Sports</p>
+            </div>
+            <div>
+              <p>Business</p>
+            </div>
+            <div>
+              <p>Technology</p>
+            </div>
+          </div>
+          <div class="contactUs">
+            <div class="contact">
+              <p>Contact Us</p>
+              <div>Phone No. - <span>9391983250</span></div>
+              <div>Email - <span>sreekanthdega8@gmail.com</span></div>
+              <div>Address - <span>Mumbai, India</span></div>
+            </div>
+            <div class="icon">
+              <i class="fa-brands fa-square-facebook"></i>
+              <i class="fa-brands fa-instagram"></i>
+              <i class="fa-brands fa-youtube"></i>
+            </div>
+          </div>
+        </div>
+        <div class="right">
+          <div class="newsletter">
+            <p>Subscribe to Our Newsletter</p>
+            <div class="email">
+              <input type="email" placeholder="Enter Your Email Here" />
+              <button>Subscribe</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="copyrights">Copyrights &copy; 2022 Coders Villa</div>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
